@@ -3,7 +3,7 @@ import Introduction from './components/Introduction';
 
 function App() {
   return (
-    <div className="bg-gray-100 min-h-screen font-poppins">
+    <div className="bg-hextech-void text-slate-100 min-h-screen font-poppins">
       <Introduction />
     </div>
   );

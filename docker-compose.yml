@@ -1,0 +1,10 @@
+services:
+  web-portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: web-portfolio:latest
+    container_name: web-portfolio
+    restart: unless-stopped
+    ports:
+      - "8080:80"
